@@ -1,5 +1,7 @@
 # Warehouse Query API - Builder Pattern Demo
 
+![banner](./banner.png)
+
 A REST API demonstrating the Builder Pattern in Rust with type-state pattern for compile-time safety.
 
 ## The Problem This Solves
